@@ -18,19 +18,24 @@ Rather than simply documenting alert findings, each investigation focuses on the
 
 ## Investigation Index
 
-| # | Investigation | Platform | Status |
-|---|---|---|---|
-| 01 | Phishing Email Investigation | Let'sDefend | Completed |
-| 02 | External Network Scanning Investigation | TBD | Planned |
-| 03 | Brute Force Attack Investigation | TBD | Planned |
-| 04 | Suspicious PowerShell Execution | TBD | Planned |
-| 05 | Malware Execution Investigation | TBD | Planned |
+| # | Investigation | Platform | Classification | Status |
+|---|---|---|---|---|
+| 01 | Phishing Email Investigation | Let'sDefend | Phishing | Completed |
+| 02 | Lumma Stealer – ClickFix Phishing Investigation | Let'sDefend | Malware / Phishing | Completed |
+| 03 | CVE-2024-49138 Exploitation Investigation | Let'sDefend | Privilege Escalation | Completed |
+| 04 | External Network Scanning Investigation | TBD | Network Security | Planned |
+| 05 | Brute Force Attack Investigation | TBD | Authentication Attacks | Planned |
+| 06 | Suspicious PowerShell Execution | TBD | Endpoint Security | Planned |
+
+---
+
+## Completed Investigations
 
 ### Case 01 – Phishing Email Investigation
 
 **Scenario:** Investigation of a phishing email that resulted in malicious file execution on the recipient's endpoint.
 
-**Key investigation areas:**
+**Key Investigation Areas:**
 - Email Gateway Investigation
 - Proxy Log Analysis
 - URL and File Analysis
@@ -40,9 +45,42 @@ Rather than simply documenting alert findings, each investigation focuses on the
 - IOC Identification and Consolidation
 - Incident Containment
 
-**Tools and platforms:** Let'sDefend, VirusTotal, Email Gateway, Proxy Logs, EDR.
+**Tools and Platforms:** Let'sDefend, VirusTotal, Email Gateway, Proxy Logs, EDR.
 
 [View Investigation](01-Phishing-Email-Investigation.pdf)
+
+### Case 02 – Lumma Stealer ClickFix Investigation
+
+**Scenario:** Investigation of a ClickFix phishing campaign that delivered Lumma Stealer through a malicious website and PowerShell execution chain.
+
+**Key Investigation Areas:**
+- Email Gateway Investigation
+- Phishing URL Analysis
+- ClickFix Attack Technique
+- PowerShell Execution Analysis
+- Process Chain Investigation
+- DLL Side-Loading Investigation
+- Malware Identification and Threat Intelligence
+- IOC Identification and Consolidation
+
+**Tools and Platforms:** Let'sDefend, EDR, Log Management, Threat Intelligence.
+
+### Case 03 – CVE-2024-49138 Exploitation Investigation
+
+**Scenario:** Investigation of suspicious endpoint activity associated with the exploitation of CVE-2024-49138, involving a malicious executable downloaded from an external source and executed on a Windows endpoint.
+
+**Key Investigation Areas:**
+- Alert Triage and Initial Assessment
+- PowerShell Command Analysis
+- External Download Investigation
+- Malware Hash Analysis
+- Windows Process Investigation
+- Parent-Child Process Analysis
+- MITRE ATT&CK Mapping
+- Endpoint Security and Quarantine Verification
+- Threat Indicator Identification
+
+**Tools and Platforms:** Let'sDefend, EDR, Log Management, VirusTotal.
 
 ---
 
@@ -63,13 +101,16 @@ My investigations follow a structured SOC workflow:
 
 - Security Alert Triage
 - Phishing Investigation
+- Malware Investigation
 - Email Security Analysis
 - Network Log Analysis
 - Threat Intelligence
 - IOC Analysis
 - Windows Process Analysis
+- PowerShell Investigation
 - Endpoint Detection and Response (EDR)
 - MITRE ATT&CK Mapping
+- Privilege Escalation Investigation
 - Incident Response
 
 ## Tools & Technologies
@@ -80,6 +121,7 @@ My investigations follow a structured SOC workflow:
 - Email Security Gateways
 - Proxy Logs
 - Endpoint Detection and Response (EDR)
+- Windows Event and Process Telemetry
 - MITRE ATT&CK Framework
 
 ## Disclaimer
@@ -99,6 +141,8 @@ Computer Engineering graduate specializing in Cybersecurity, with practical SOC 
 Currently developing hands-on skills in SOC operations, threat detection, security monitoring, incident investigation, and response.
 
 **GitHub:** [Abdalrahmanahmedd](https://github.com/Abdalrahmanahmedd)
+
+**LinkedIn:** [Abdelrahman Ahmed](https://www.linkedin.com/in/abdalrahmanahmed54/)
 
 ---
 
